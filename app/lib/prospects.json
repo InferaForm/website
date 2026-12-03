@@ -6643,5 +6643,50 @@
     "reply2": "Friday at 2pm is booked, see you then. Marking the bed areas with stakes or flour would help. We'll walk the yard together and talk through the options and next steps. Windsor Lawns",
     "replyPromise": null,
     "website": "https://www.windsorlawnsinc.com"
+  },
+  {
+    "slug": "tree-top-nursery-sauk-centre-14e15f",
+    "business": "Tree Top Nursery",
+    "trade": "Landscaping",
+    "city": "Sauk Centre",
+    "state": "MN",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, we're on the east side of Sauk Centre and want three shade trees planted along our back fence, plus fresh mulch beds out front. Could someone come take a look this week?",
+    "reply1": "Hi, this is Tree Top Nursery. Thanks for getting in touch, we'd be glad to look at the tree planting and mulch beds. We can come by Thursday at 10am or Friday at 2pm. Which suits you?",
+    "customerFollow": "Friday at 2 works. Do I need to decide on the tree types before you come?",
+    "reply2": "Friday at 2pm is booked, see you then. No need to decide beforehand. We'll walk the yard with you and talk through tree options and the beds. Just think about where you want the shade.",
+    "replyPromise": null,
+    "website": "https://treetopnurserymn.com"
+  },
+  {
+    "slug": "electric-service-company-of-blue-earth-i-blue-earth-17ad45",
+    "business": "Electric Service Company of Blue Earth, Inc.",
+    "trade": "HVAC",
+    "city": "Blue Earth",
+    "state": "MN",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, our furnace started making a loud banging noise when it kicks on tonight and the house is slow to warm up. We're in Blue Earth. Could someone come take a look this week?",
+    "reply1": "Hi, thanks for contacting Electric Service Company of Blue Earth. Banging on startup is worth having checked. We can send a technician Wednesday at 9am or Thursday at 1pm. Which suits you better?",
+    "customerFollow": "Thursday at 1pm works. Is there anything I should do before the technician arrives, like turning the furnace off?",
+    "reply2": "Thursday at 1pm is booked for you. Until then, if the banging is loud or you notice any odd smells, switch the furnace off at the thermostat. Please clear space around the unit so our technician can get to it easily.",
+    "replyPromise": "We typically respond within 1-2 business days .",
+    "website": "https://electricserviceblueearth.com"
+  },
+  {
+    "slug": "signature-heating-and-cooling-honea-path-af1c6d",
+    "business": "Signature Heating and Cooling",
+    "trade": "HVAC",
+    "city": "Honea Path",
+    "state": "SC",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, our AC is running but only blowing warm air and the house in Honea Path is already at 82. Can someone come take a look tomorrow?",
+    "reply1": "Hi, this is Signature Heating and Cooling. Sorry about the warm house. We can send a technician tomorrow at 8:30am or 10:30am. Which works better for you?",
+    "customerFollow": "8:30 works. Is there anything I should do before the technician arrives?",
+    "reply2": "8:30am tomorrow is booked. Please make sure the technician can get to your indoor unit and thermostat. If anything changes tonight, just reply here. Signature Heating and Cooling",
+    "replyPromise": null,
+    "website": "https://signatureheatingcooling.com"
   }
 ]
