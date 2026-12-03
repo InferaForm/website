@@ -6628,5 +6628,20 @@
     "reply2": "You're booked for Friday at 2pm. It helps if we can see where the water line enters your home, and any details of your current filter if you have them. See you then. Rocky Mountain Water",
     "replyPromise": null,
     "website": "https://rmwaterconditioning.com"
+  },
+  {
+    "slug": "windsor-lawns-windsor-1e6ffb",
+    "business": "Windsor Lawns",
+    "trade": "Landscaping",
+    "city": "Windsor",
+    "state": "WI",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, we just moved into a house in Windsor and the backyard is mostly bare dirt. We'd like a new lawn and a few planting beds along the fence. Could someone come take a look this week?",
+    "reply1": "Hi, this is Windsor Lawns. Thanks for getting in touch, we'd be glad to look at your yard and talk through a new lawn and planting beds. Could we visit Thursday at 10am or Friday at 2pm?",
+    "customerFollow": "Friday at 2pm works. Should I mark out where I'd like the beds before you come?",
+    "reply2": "Friday at 2pm is booked, see you then. Marking the bed areas with stakes or flour would help. We'll walk the yard together and talk through the options and next steps. Windsor Lawns",
+    "replyPromise": null,
+    "website": "https://www.windsorlawnsinc.com"
   }
 ]
