@@ -6688,5 +6688,35 @@
     "reply2": "8:30am tomorrow is booked. Please make sure the technician can get to your indoor unit and thermostat. If anything changes tonight, just reply here. Signature Heating and Cooling",
     "replyPromise": null,
     "website": "https://signatureheatingcooling.com"
+  },
+  {
+    "slug": "lh-reed-sons-honesdale-3a7aed",
+    "business": "LH Reed & Sons",
+    "trade": "HVAC",
+    "city": "Honesdale",
+    "state": "PA",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, our furnace started blowing cold air tonight and the house is already down to 62. Could someone come take a look tomorrow morning?",
+    "reply1": "Hi, this is LH Reed & Sons. Sorry about the furnace, we can help. We have a technician available tomorrow at 8:30am or 11:00am. Which works better for you?",
+    "customerFollow": "8:30 works. Is there anything I should do with the furnace before the technician arrives?",
+    "reply2": "You're booked for 8:30am tomorrow. Please leave the thermostat set to heat and make sure the technician has clear access to the furnace. Reply here if anything changes. LH Reed & Sons",
+    "replyPromise": null,
+    "website": "https://lhreedandsonsinc.com"
+  },
+  {
+    "slug": "victorie-beauty-spa-nicole-nibley-c34ef1",
+    "business": "Victorie Beauty Spa Nicole",
+    "trade": "Med spa",
+    "city": "Nibley",
+    "state": "UT",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, I'm in Nibley and have been thinking about a treatment for acne scarring on my cheeks. Could I come in for a consultation sometime next week?",
+    "reply1": "Hi, this is Victorie Beauty Spa Nicole. Thanks for getting in touch about acne scarring. We'd be glad to talk through options with you. Would Thursday at 10:00am or Friday at 3:30pm suit you better?",
+    "customerFollow": "Friday at 3:30 works great. Is there anything I should bring with me?",
+    "reply2": "You're booked for Friday at 3:30pm. Just bring any questions and a list of the skincare products you use now. We'll go over options and pricing with you in person. See you then.",
+    "replyPromise": null,
+    "website": "https://victoriebeautyspa.com"
   }
 ]
