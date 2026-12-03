@@ -6778,5 +6778,20 @@
     "reply2": "You're booked for Friday at 3pm. Photos of the kitchen and any ideas you like are helpful, and we can go over the rest when we see it. See you then. - Tightline Design",
     "replyPromise": null,
     "website": "https://www.tightlinedesign.com"
+  },
+  {
+    "slug": "whittwood-rigby-abae7b",
+    "business": "Whittwood",
+    "trade": "Remodeling",
+    "city": "Rigby",
+    "state": "ID",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, we're thinking about redoing our kitchen in Rigby. The cabinets are original from the 70s and we'd like to open up the wall to the dining room. Could someone come take a look this week?",
+    "reply1": "Hi, this is Whittwood. Thanks for getting in touch about your kitchen. We'd be glad to come and take a look. Would Thursday at 10am or Friday at 2pm suit you better?",
+    "customerFollow": "Friday at 2 works. Is there anything I should have ready before you come, like photos or measurements?",
+    "reply2": "Friday at 2pm is booked for you. No need to measure, we'll do that on site. A few photos of the kitchen and the wall, plus a rough idea of what you want changed, will help. See you then.",
+    "replyPromise": null,
+    "website": "https://www.whittwoodconstruction.com"
   }
 ]
