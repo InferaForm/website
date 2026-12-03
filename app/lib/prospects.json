@@ -6748,5 +6748,35 @@
     "reply2": "You're booked for 8:30am tomorrow. Please clear a path to the furnace and note anything the thermostat is showing. See you then. Van Asten Heating & Cooling",
     "replyPromise": null,
     "website": "https://vanastenheating.com"
+  },
+  {
+    "slug": "fossil-ridge-hugo-5b0f0a",
+    "business": "Fossil Ridge",
+    "trade": "Roofing",
+    "city": "Hugo",
+    "state": "OK",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, we noticed a water stain on our living room ceiling after the storm last night. We're in Hugo and think it might be coming from the roof. Can someone come take a look this week?",
+    "reply1": "Hi, this is Fossil Ridge Roofing. Sorry to hear about the stain, we can come take a look. Would Thursday at 9am or Friday at 1pm suit you better?",
+    "customerFollow": "Thursday at 9 works. Is there anything I should do before you come, like clearing out the attic?",
+    "reply2": "Thursday at 9am is booked in for you. If you can make sure we can get to the attic access and the room with the stain, that's plenty. We'll look at the roof and talk you through what we find.",
+    "replyPromise": "We'll respond within 24 hours.",
+    "website": "https://fossilridgeroofing.com"
+  },
+  {
+    "slug": "tightline-design-llc-miles-city-ef7da8",
+    "business": "Tightline Design LLC",
+    "trade": "Remodeling",
+    "city": "Miles City",
+    "state": "MT",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, we want to redo our kitchen in our house in Miles City. The cabinets and counters are about 25 years old and we'd like someone to come look at it. Can anyone stop by this week?",
+    "reply1": "Hi, thanks for contacting Tightline Design. We'd be glad to look at your kitchen. We can stop by Thursday at 10am or Friday at 3pm. Does either work for you? - Tightline Design",
+    "customerFollow": "Friday at 3 works. Is there anything I should have ready before you come, like photos or measurements?",
+    "reply2": "You're booked for Friday at 3pm. Photos of the kitchen and any ideas you like are helpful, and we can go over the rest when we see it. See you then. - Tightline Design",
+    "replyPromise": null,
+    "website": "https://www.tightlinedesign.com"
   }
 ]
