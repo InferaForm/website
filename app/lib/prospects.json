@@ -6718,5 +6718,20 @@
     "reply2": "You're booked for Friday at 3:30pm. Just bring any questions and a list of the skincare products you use now. We'll go over options and pricing with you in person. See you then.",
     "replyPromise": null,
     "website": "https://victoriebeautyspa.com"
+  },
+  {
+    "slug": "visit-delavan-delavan-08d8c4",
+    "business": "Visit Delavan",
+    "trade": "Med spa",
+    "city": "Delavan",
+    "state": "WI",
+    "rating": null,
+    "reviews": 0,
+    "customerAsk": "Hi, I'd like to book a first skincare consultation before my sister's wedding in October. Do you have anything open on a Saturday morning?",
+    "reply1": "Hi, this is Visit Delavan. Thanks for getting in touch, we'd be happy to set up a first consultation. We have Saturday at 10:00am or Monday at 5:30pm open. Which suits you better?",
+    "customerFollow": "Saturday at 10 works. Should I wear makeup or come without any?",
+    "reply2": "You're booked for Saturday at 10:00am. Please come with a clean, makeup-free face if you can, and bring any questions or photos of what you have in mind. See you then. Visit Delavan",
+    "replyPromise": null,
+    "website": "https://visitdelavanwi.com"
   }
 ]
