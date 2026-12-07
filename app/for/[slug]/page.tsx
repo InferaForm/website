@@ -1,7 +1,7 @@
 import type { Metadata } from "next"
 import { notFound } from "next/navigation"
 import { pageMeta } from "@/app/lib/seo"
-import { ArrowRight, Clock, Moon, Star } from "lucide-react"
+import { ArrowRight, Clock, Eye, Moon, Star } from "lucide-react"
 
 import { Button } from "@/app/components/ui/button"
 import { Section, Pill } from "@/app/components/site/primitives"
@@ -49,6 +49,15 @@ function Bubble({ from, children, time }: { from: "customer" | "business"; child
   )
 }
 
+function Tiles({ className }: { className: string }) {
+  return (
+    <div className={`grid-cols-2 gap-4 text-sm ${className}`}>
+      <div className="rounded-xl border border-foreground/10 p-4"><Clock className="mb-2 h-4 w-4 text-primary" />Text and call within 60 seconds of every form, call or ad lead</div>
+      <div className="rounded-xl border border-foreground/10 p-4"><Moon className="mb-2 h-4 w-4 text-primary" />Nights, weekends and while you&rsquo;re on a job</div>
+    </div>
+  )
+}
+
 export default async function ProspectPage({ params }: Props) {
   const p = getProspect((await params).slug)
   if (!p) notFound()
@@ -84,10 +93,7 @@ export default async function ProspectPage({ params }: Props) {
                   <a href="#demo"><Button size="lg" className="w-full gap-2 sm:w-auto">Get the text on your phone <ArrowRight className="h-4 w-4" /></Button></a>
                   <a href={BOOKING_URL} target="_blank" rel="noreferrer"><Button size="lg" variant="outline" className="w-full sm:w-auto">Book 15 minutes</Button></a>
                 </div>
-                <div className="mt-10 grid grid-cols-2 gap-4 text-sm">
-                  <div className="rounded-xl border border-foreground/10 p-4"><Clock className="mb-2 h-4 w-4 text-primary" />Text and call within 60 seconds of every form, call or ad lead</div>
-                  <div className="rounded-xl border border-foreground/10 p-4"><Moon className="mb-2 h-4 w-4 text-primary" />Nights, weekends and while you&rsquo;re on a job</div>
-                </div>
+                <Tiles className="mt-10 hidden lg:grid" />
               </div>
 
               <div className="mx-auto w-full max-w-md rounded-[2rem] border border-foreground/10 bg-background p-5 shadow-xl">
@@ -105,9 +111,28 @@ export default async function ProspectPage({ params }: Props) {
                 </div>
                 <p className="mt-4 text-center text-xs text-muted-foreground">An example written for {p.business}. Real replies use your prices, hours and calendar.</p>
               </div>
+              {/* On phones the example conversation comes first, then these tiles. */}
+              <Tiles className="grid lg:hidden" />
             </div>
           </Section>
         </div>
+
+        {p.siteNotes?.length ? (
+          <Section className="py-14">
+            <div className="mx-auto max-w-3xl">
+              <Pill>I looked at your site</Pill>
+              <h2 className="mt-5 text-2xl font-bold sm:text-3xl">What I noticed on {p.business}&rsquo;s website</h2>
+              <ul className="mt-6 space-y-4">
+                {p.siteNotes.map((n, i) => (
+                  <li key={i} className="flex gap-3 rounded-xl border border-foreground/10 p-4 text-[15px] leading-relaxed">
+                    <Eye className="mt-0.5 h-4 w-4 shrink-0 text-primary" />
+                    <span>{n}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </Section>
+        ) : null}
 
         <div id="demo">
           <DemoText />
@@ -116,10 +141,10 @@ export default async function ProspectPage({ params }: Props) {
         <Section className="py-16 text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">One {p.trade.toLowerCase()} business per area</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: reduced pricing for the first three months, month to month, and the ad accounts stay in your name.
+            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: reduced pricing for the first three months, month to month.
           </p>
           <a href={BOOKING_URL} target="_blank" rel="noreferrer" className="mt-8 inline-block"><Button size="lg" className="gap-2">Book 15 minutes with Huzaifa <ArrowRight className="h-4 w-4" /></Button></a>
-          <p className="mt-4 text-sm text-muted-foreground">Or reply to hello@inferaform.com</p>
+          <p className="mt-4 text-sm text-muted-foreground">Or reply to <a href="mailto:hello@inferaform.com" className="text-primary hover:underline">hello@inferaform.com</a></p>
         </Section>
       </main>
       <Footer />

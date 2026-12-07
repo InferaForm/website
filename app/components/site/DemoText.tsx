@@ -7,11 +7,18 @@ import { Button } from "@/app/components/ui/button"
 import { Card, CardContent } from "@/app/components/ui/card"
 import { Input } from "@/app/components/ui/input"
 import { Label } from "@/app/components/ui/label"
-import { PRONTO_DEMO_URL } from "@/app/lib/site-data"
+import { PRONTO_DEMO_URL, PUBLIC_BOOKING_URL } from "@/app/lib/site-data"
 import { Section, Pill, Reveal } from "./primitives"
 
-const consentText =
-  "I agree to receive text messages from Inferaform's demo assistant; msg & data rates may apply; reply STOP to opt out."
+const consentText = (
+  <>
+    I agree to receive text messages from Inferaform&apos;s demo assistant at this number, including a few follow-ups if I don&apos;t reply.
+    Consent is not a condition of purchase. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.
+    See our{" "}
+    <a href="/privacy" className="text-primary hover:underline">Privacy Policy</a> and{" "}
+    <a href="/terms" className="text-primary hover:underline">Terms</a>.
+  </>
+)
 
 // US and Canadian numbers only, sent as E.164 (+15551234567)
 function toE164(raw: string) {
@@ -71,7 +78,10 @@ export function DemoText({ industry }: { industry?: string }) {
           <Pill>Live demo</Pill>
           <h2 className="mt-4 text-3xl sm:text-5xl font-bold">Text yourself a demo</h2>
           <p className="mt-3 max-w-xl text-muted-foreground">
-            See what your {industry ? `${industry.toLowerCase()} ` : ""}leads would get. Enter your mobile number and Pronto, our follow-up assistant, texts you within seconds. Reply like a customer would and watch it answer questions and offer appointment times.
+            See what your {industry ? `${industry.toLowerCase()} ` : ""}leads would get. Enter your mobile number and Pronto, our reply assistant, texts you within seconds as our demo business, AquaPure Water (a water-treatment company). Yours would use your business name, services and prices. Reply like a customer would and watch it answer questions and offer appointment times.
+          </p>
+          <p className="mt-3 max-w-xl text-sm text-muted-foreground">
+            Like it would with a real lead, it may send a few follow-up texts if you don&apos;t reply. Reply STOP at any time and it stops.
           </p>
           <ul className="mt-6 space-y-3 text-sm">
             {[
@@ -97,10 +107,20 @@ export function DemoText({ industry }: { industry?: string }) {
                 <Check className="h-8 w-8" strokeWidth={3}/>
               </motion.div>
               <h3 className="mt-6 text-2xl font-semibold">Check your phone</h3>
-              <p className="mt-2 max-w-sm text-muted-foreground">You&apos;ll get a text in a few seconds. Reply to it like a customer would.</p>
-              <Button onClick={() => setSent(false)} variant="outline" className="mt-8">
-                Try another number
-              </Button>
+              <p className="mt-2 max-w-sm text-muted-foreground">You&apos;ll get a text in a few seconds from our demo business, AquaPure Water. Reply to it like a customer would.</p>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href={PUBLIC_BOOKING_URL} target="_blank" rel="noreferrer">
+                  <Button className="w-full gap-2 sm:w-auto">Book 15 minutes <ArrowRight className="h-4 w-4"/></Button>
+                </a>
+                <Button onClick={() => setSent(false)} variant="outline">
+                  Try another number
+                </Button>
+              </div>
+              <p className="mt-6 max-w-sm text-xs text-muted-foreground">
+                Nothing arrived after a couple of minutes? Some carriers delay or filter new numbers. Email{" "}
+                <a href="mailto:hello@inferaform.com" className="text-primary hover:underline">hello@inferaform.com</a>{" "}
+                or book a time above and we&apos;ll show you the demo live.
+              </p>
             </CardContent>
           ) : (
             <CardContent className="pt-6">

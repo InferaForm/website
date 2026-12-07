@@ -139,7 +139,7 @@ Submitted: ${new Date().toISOString()}
 
     return NextResponse.json(
       {
-        error: 'Failed to send your report. Please try emailing us directly at inferaform@gmail.com',
+        error: 'Failed to send your report. Please try emailing us directly at hello@inferaform.com',
         details: process.env.NODE_ENV === 'development' && err instanceof Error ? err.message : undefined,
       },
       { status: 500 }

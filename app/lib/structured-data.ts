@@ -15,7 +15,7 @@ export const organization = {
   name: "Inferaform",
   url: SITE_URL,
   logo: `${SITE_URL}/icon.svg`,
-  email: "inferaform@gmail.com",
+  email: "hello@inferaform.com",
   description:
     "Google and Meta ads, AI lead follow-up and local SEO for high-ticket local businesses in the US and Canada.",
   areaServed,

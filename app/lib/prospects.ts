@@ -21,6 +21,8 @@ export type Prospect = {
   replyPromise: string | null
   // Their own website, shown in the "opened their page" alert. Never shown on the page.
   website?: string
+  // Email-campaign pages only: what I noticed on their site (true, checkable facts).
+  siteNotes?: string[]
 }
 
 export const prospects = data as Prospect[]

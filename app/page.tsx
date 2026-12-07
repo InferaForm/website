@@ -58,18 +58,18 @@ function Hero() {
       <div className="absolute left-1/2 top-[-12rem] -z-10 h-[32rem] w-[56rem] -translate-x-1/2 rounded-full bg-primary/15 blur-[120px]" />
       <Section className="grid items-center gap-14 py-16 lg:grid-cols-[1.1fr_0.9fr] lg:py-28">
         <motion.div variants={fadeUp} initial="hidden" animate="show">
-          <Pill>Google &amp; Meta ads + AI follow-up</Pill>
+          <Pill>Instant reply + booking for local service businesses</Pill>
           <h1 className="mt-6 text-4xl font-bold leading-[1.05] sm:text-6xl">
-            Ads that bring you leads.{" "}
-            <span className="text-primary">Automation that books them.</span>
+            A customer asks for a quote at 9:14pm.{" "}
+            <span className="text-primary">They get a text back from you at 9:15.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-            We run your Google and Meta ads, then our AI follows up with every new lead in under 60 seconds by text, call and email, so more of them end up as appointments on your calendar.
+            Pronto texts every new website enquiry and missed call within a minute, in your business&apos;s name, answers the usual questions and books the job into your calendar. Need more leads as well? We also run Google and Meta ads.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href="#contact"><Button size="lg" className="w-full gap-2 sm:w-auto">Claim your free audit <ArrowRight className="h-4 w-4"/></Button></a>
-            <a href="#how-it-works"><Button size="lg" variant="outline" className="w-full sm:w-auto">See how it works</Button></a>
+            <a href="#demo"><Button size="lg" variant="outline" className="w-full sm:w-auto">Text me the demo</Button></a>
           </div>
 
           <div className="mt-8 flex max-w-xl items-start gap-3 rounded-2xl border border-primary/25 bg-primary/[0.06] p-4">
@@ -337,6 +337,9 @@ function Pipeline() {
 }
 
 // ---------- Pronto (our follow-up system) ----------
+// TODO(founder): set price and pilot terms
+const assistantPriceLine = "Pronto on its own: from [PRICE]/month after a free [PILOT LENGTH] pilot."
+
 const prontoFeatures = [
   { icon: MessageSquare, title: "Texts every lead in seconds", desc: "Form, Facebook lead ad, missed call or text: the first reply goes out right away, day or night." },
   { icon: PhoneCall, title: "Rings you to connect", desc: "Your phone rings with “New lead, press 1 to connect” so you can talk to them while they’re still interested." },
@@ -366,6 +369,7 @@ function Pronto() {
             <p className="mt-3 max-w-xl text-muted-foreground">
               Pronto is the lead follow-up software we built and run for every client. It answers each new lead by text, gets you on the phone with them, and books the appointment, so the leads from your ads don&apos;t sit waiting.
             </p>
+            <p className="mt-3 max-w-xl font-medium">{assistantPriceLine}</p>
           </Reveal>
           <div className="mt-8 grid gap-5 sm:grid-cols-2">
             {prontoFeatures.map(({ icon: Icon, title, desc }) => (
@@ -471,6 +475,21 @@ function IndustriesTeaser() {
 // ---------- Pricing ----------
 const tiers = [
   {
+    name: "Reply assistant",
+    // TODO(founder): set price and pilot terms
+    price: "[PRICE]",
+    period: "/mo",
+    for: "Pronto on its own, no ads needed. [PILOT TERMS]",
+    features: [
+      "Text reply to every form, missed call and lead ad within a minute",
+      "Rings you to connect while the lead is still interested",
+      "Answers questions and books into your calendar",
+      "Reminders, no-show and old-lead follow-up",
+      "See every conversation and take over anytime",
+    ],
+    cta: "Start with the assistant",
+  },
+  {
     name: "Ads",
     price: "$1,500",
     period: "/mo",
@@ -526,7 +545,7 @@ function Pricing() {
           </p>
         </motion.div>
 
-        <div className="mt-12 grid gap-6 lg:grid-cols-3">
+        <div className="mt-12 grid gap-6 md:grid-cols-2 xl:grid-cols-4">
           {tiers.map((t) => (
             <Card
               key={t.name}
@@ -629,15 +648,15 @@ export default function InferaformWebsite() {
       <Navbar />
       <main>
         <Hero />
+        <div className="border-y border-foreground/5 bg-card/40">
+          <DemoText />
+        </div>
         <Problem />
         <Services />
         <AdMakeover example={industries[0].adExample} />
         <Pipeline />
         <CalculatorTeaser />
         <Pronto />
-        <div className="border-y border-foreground/5 bg-card/40">
-          <DemoText />
-        </div>
         <RampChart />
         <Testimonials />
         <IndustriesTeaser />

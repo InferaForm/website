@@ -38,8 +38,8 @@ export function Navbar() {
         </nav>
         <div className="flex items-center gap-2">
           <a href={CLIENT_LOGIN_URL} className="hidden px-3 text-sm text-foreground/70 transition-colors hover:text-foreground lg:block">Client login</a>
-          <Link href="/#contact" className="hidden sm:block">
-            <Button className="gap-2">Free audit <ArrowRight className="h-4 w-4"/></Button>
+          <Link href="/#demo">
+            <Button className="gap-2 whitespace-nowrap px-3.5 sm:px-5">Try the demo <ArrowRight className="hidden h-4 w-4 sm:block"/></Button>
           </Link>
           <button
             type="button"

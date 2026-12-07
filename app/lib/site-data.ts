@@ -25,6 +25,9 @@ export const SITE_URL = "https://www.inferaform.com"
 export const CLIENT_LOGIN_URL = "https://pronto.inferaform.com/login"
 // Pronto texts a live demo to the visitor's phone. Returns 200 { ok } or 4xx/503 { error }.
 export const PRONTO_DEMO_URL = "https://pronto.inferaform.com/api/demo"
+// Same calendar link as BOOKING_URL in prospects.ts. Client components must import it from here:
+// importing prospects.ts in a client component ships all of prospects.json (every /for/ slug) to the browser.
+export const PUBLIC_BOOKING_URL = "https://calendar.app.google/3nUST4xsqchDzfdUA"
 
 export type Industry = {
   slug: string

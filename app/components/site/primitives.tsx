@@ -3,8 +3,10 @@
 import React from "react"
 import { motion } from "framer-motion"
 
+// Text ships visible: the "hidden" state is the same as "show", so headlines and buttons
+// never wait for JavaScript (and still appear if a script fails to load).
 export const fadeUp = {
-  hidden: { opacity: 0, y: 24 },
+  hidden: { opacity: 1, y: 0 },
   show: { opacity: 1, y: 0, transition: { duration: 0.5 } },
 }
 

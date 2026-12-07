@@ -9,12 +9,12 @@ import { Card, CardContent } from "@/app/components/ui/card"
 import { Input } from "@/app/components/ui/input"
 import { Label } from "@/app/components/ui/label"
 import { Textarea } from "@/app/components/ui/textarea"
-import { industries } from "@/app/lib/site-data"
+import { industries, PUBLIC_BOOKING_URL } from "@/app/lib/site-data"
 import { Section, Pill } from "./primitives"
 
 // ---------- Contact ----------
 const industryOptions = [...industries.map((i) => i.name), "Other"]
-const budgetOptions = ["Under $1,500/mo", "$1,500 – $3,000/mo", "$3,000 – $10,000/mo", "$10,000+/mo", "Not running ads yet"]
+const budgetOptions = ["Under $1,500/mo", "$1,500 – $3,000/mo", "$3,000 – $10,000/mo", "$10,000+/mo", "Not running ads yet", "I only want the reply assistant"]
 
 const selectClass =
   "flex h-11 w-full rounded-xl border border-input bg-background px-3 text-base focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
@@ -44,7 +44,7 @@ export function Contact({ defaultIndustry = "" }: { defaultIndustry?: string }) 
 
       if (res.ok) {
         setSubmitted(true)
-        toast.success("Thanks! We'll be in touch within one business day.", {
+        toast.success("Thanks! Your request is in.", {
           duration: 5000,
         })
         form.reset()
@@ -91,7 +91,7 @@ export function Contact({ defaultIndustry = "" }: { defaultIndustry?: string }) 
           </ol>
 
           <div className="mt-10 space-y-3 text-sm text-muted-foreground">
-            <a href="mailto:inferaform@gmail.com" className="flex items-center gap-3 hover:text-foreground"><Mail className="h-4 w-4 text-primary"/> inferaform@gmail.com</a>
+            <a href="mailto:hello@inferaform.com" className="flex items-center gap-3 hover:text-foreground"><Mail className="h-4 w-4 text-primary"/> hello@inferaform.com</a>
             <div className="flex items-center gap-3"><Globe className="h-4 w-4 text-primary"/> Serving the US and Canada</div>
           </div>
         </div>
@@ -109,11 +109,16 @@ export function Contact({ defaultIndustry = "" }: { defaultIndustry?: string }) 
               </motion.div>
               <h3 className="mt-6 text-2xl font-semibold">Request received</h3>
               <p className="mt-2 max-w-sm text-muted-foreground">
-                We&apos;ll start on your audit and reach out within one business day to set up a time to walk through it.
+                We&apos;ll reply by email. Don&apos;t want to wait? Pick a time on the calendar and we&apos;ll talk it through.
               </p>
-              <Button onClick={() => setSubmitted(false)} variant="outline" className="mt-8">
-                Submit another request
-              </Button>
+              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+                <a href={PUBLIC_BOOKING_URL} target="_blank" rel="noreferrer">
+                  <Button className="w-full gap-2 sm:w-auto">Book 15 minutes <ArrowRight className="h-4 w-4"/></Button>
+                </a>
+                <Button onClick={() => setSubmitted(false)} variant="outline">
+                  Submit another request
+                </Button>
+              </div>
             </CardContent>
           ) : (
             <CardContent className="pt-6">
@@ -151,8 +156,8 @@ export function Contact({ defaultIndustry = "" }: { defaultIndustry?: string }) 
                     </select>
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="budget">Monthly ad budget</Label>
-                    <select id="budget" name="budget" required defaultValue="" className={selectClass}>
+                    <Label htmlFor="budget">Monthly ad budget <span className="text-muted-foreground">(optional)</span></Label>
+                    <select id="budget" name="budget" defaultValue="" className={selectClass}>
                       <option value="" disabled>Select one</option>
                       {budgetOptions.map((x) => <option key={x}>{x}</option>)}
                     </select>
@@ -178,7 +183,12 @@ export function Contact({ defaultIndustry = "" }: { defaultIndustry?: string }) 
                 <Button type="submit" size="lg" className="w-full gap-2" disabled={submitting}>
                   {submitting ? "Sending..." : "Get my free audit"} <ArrowRight className="h-4 w-4"/>
                 </Button>
-                <p className="text-center text-xs text-muted-foreground">No contract, no spam. We&apos;ll only use your details to prepare your audit.</p>
+                <p className="text-center text-xs text-muted-foreground">
+                  No contract, no spam. By submitting, you agree that Inferaform may contact you about this request by email, phone or text.
+                  Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See our{" "}
+                  <a href="/privacy" className="text-primary hover:underline">Privacy Policy</a> and{" "}
+                  <a href="/terms" className="text-primary hover:underline">Terms</a>.
+                </p>
               </form>
             </CardContent>
           )}

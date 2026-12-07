@@ -46,14 +46,18 @@ export function Footer() {
               <p className="font-medium">Get in touch</p>
               <ul className="mt-4 space-y-3 text-muted-foreground">
                 <li><Link href="/#contact" className="hover:text-foreground">Free ad audit</Link></li>
-                <li><a href="mailto:inferaform@gmail.com" className="hover:text-foreground">inferaform@gmail.com</a></li>
+                <li><a href="mailto:hello@inferaform.com" className="hover:text-foreground">hello@inferaform.com</a></li>
                 <li><a href={CLIENT_LOGIN_URL} className="hover:text-foreground">Client login</a></li>
               </ul>
             </div>
           </div>
         </div>
-        <div className="mt-14 border-t border-foreground/5 pt-6 text-xs text-muted-foreground">
-          © {new Date().getFullYear()} Inferaform. All rights reserved.
+        <div className="mt-14 flex flex-col gap-3 border-t border-foreground/5 pt-6 text-xs text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
+          <span>© {new Date().getFullYear()} Inferaform. All rights reserved.</span>
+          <span className="flex gap-5">
+            <Link href="/privacy" className="hover:text-foreground">Privacy</Link>
+            <Link href="/terms" className="hover:text-foreground">Terms</Link>
+          </span>
         </div>
       </Section>
     </footer>
