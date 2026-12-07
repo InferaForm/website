@@ -60,11 +60,11 @@ function Hero() {
         <motion.div variants={fadeUp} initial="hidden" animate="show">
           <Pill>Instant reply + booking for local service businesses</Pill>
           <h1 className="mt-6 text-4xl font-bold leading-[1.05] sm:text-6xl">
-            A customer asks for a quote at 9:14pm.{" "}
-            <span className="text-primary">They get a text back from you at 9:15.</span>
+            You miss their call at 2:40pm because you&apos;re on a job.{" "}
+            <span className="text-primary">At 2:41 they get a text back from your business.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-            Pronto texts every new website enquiry and missed call within a minute, in your business&apos;s name, answers the usual questions and books the job into your calendar. Need more leads as well? We also run Google and Meta ads.
+            Pronto texts your missed callers in your business&apos;s name, day or night, books them into your calendar, and rings your phone when they want to talk. No robot answers your phone. It also replies to web forms, Facebook leads and texts. Need more leads as well? We also run Google and Meta ads.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -212,7 +212,7 @@ const services = [
     subtitle: "Every lead contacted in under 60 seconds",
     features: [
       "Instant text, call and email follow-up",
-      "AI receptionist that qualifies and books",
+      "Text-back assistant that qualifies and books",
       "CRM pipeline with reminders and no-show recovery",
       "Re-engage old leads you already paid for",
     ],
