@@ -28,6 +28,11 @@ export const PRONTO_DEMO_URL = "https://pronto.inferaform.com/api/demo"
 // Same calendar link as BOOKING_URL in prospects.ts. Client components must import it from here:
 // importing prospects.ts in a client component ships all of prospects.json (every /for/ slug) to the browser.
 export const PUBLIC_BOOKING_URL = "https://calendar.app.google/3nUST4xsqchDzfdUA"
+// The "text me a demo" form. Off until US carriers approve our texting number (toll-free verification / 10DLC)
+// and a real US handset has received the demo text. While off, #demo shows a "book a call" card instead.
+export const DEMO_TEXT_LIVE = false
+// Shown under calls to action while texting is not approved for anyone.
+export const PRELAUNCH_NOTE = "Now booking pilots starting January 2027. Texting switches on only after US carriers approve your business and we test it on your line."
 
 export type Industry = {
   slug: string
@@ -101,7 +106,7 @@ export const industries: Industry[] = [
     channels: [
       { name: "Google Search & LSA", why: "Captures urgent searches like roof leak repair or storm damage roofer." },
       { name: "Meta ads", why: "Reaches homeowners in hail and wind-affected zip codes right after a storm." },
-      { name: "AI follow-up", why: "Calls and texts within seconds so you book the inspection before competitors do." },
+      { name: "AI follow-up", why: "Texts back right away and rings you to connect, so you book the inspection before competitors do." },
     ],
     adExample: {
       business: "Summit Roofing",
@@ -151,7 +156,7 @@ export const industries: Industry[] = [
     tagline: "Answer the burst pipe before the next plumber does",
     headline: "More plumbing service calls and water heater jobs",
     intro:
-      "Someone with water on the floor calls the first plumber who picks up. We get you to the top of the search, and answer every call and form in seconds, day or night.",
+      "Someone with water on the floor calls the first plumber who picks up. We get you to the top of the search, and text back every missed call and form right away, day or night.",
     pain: "Emergency calls go to whoever answers first, and after-hours leads go to voicemail while the customer keeps dialing.",
     approach: "Local Services Ads and Google Search for urgent jobs, Meta ads for water heaters and repiping, and instant follow-up on every lead.",
     offers: [
@@ -163,7 +168,7 @@ export const industries: Industry[] = [
     channels: [
       { name: "Local Services Ads", why: "Puts you at the top of Google for searches like emergency plumber near me, and you pay per lead instead of per click." },
       { name: "Google Search", why: "Catches planned jobs like water heater replacement, repiping and sewer line repair." },
-      { name: "AI follow-up", why: "Texts back every missed call and form in seconds, asks what's wrong and books the visit or alerts your on-call plumber." },
+      { name: "AI follow-up", why: "Texts back every missed call and form right away, asks what's wrong and books the visit or alerts your on-call plumber." },
     ],
     adExample: {
       business: "FlowRight Plumbing",
@@ -172,7 +177,7 @@ export const industries: Industry[] = [
     },
     faq: [
       { q: "Can you separate emergency calls from bigger jobs?", a: "Yes. We'd run emergency campaigns and planned-job campaigns like water heaters and repiping separately, with their own budgets, so one doesn't eat the other." },
-      { q: "What happens when a lead comes in at 2am?", a: "They get a text back in seconds. The AI asks what's happening and either books the first slot in the morning or alerts your on-call plumber if it's an emergency." },
+      { q: "What happens when a lead comes in at 2am?", a: "They get a text back right away. The AI asks what's happening and either books the first slot in the morning or alerts your on-call plumber if it's an emergency." },
       { q: "Do you work with plumbers who also do drain or sewer work?", a: "Yes. Drain cleaning, sewer line and camera inspection campaigns are a good fit, since people search for them by name." },
     ],
   },
@@ -338,9 +343,9 @@ export const adImprovements = [
   },
   {
     icon: Zap,
-    title: "Follow-up in seconds",
+    title: "Follow-up right away",
     before: "Leads wait hours for a callback",
-    after: "Every lead gets a text and call in under 60 seconds, with reminders until they book.",
+    after: "Every lead gets a text right away and you get a call to connect, with reminders until they book.",
   },
 ]
 

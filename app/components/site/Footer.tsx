@@ -56,6 +56,7 @@ export function Footer() {
           <span>© {new Date().getFullYear()} Inferaform. All rights reserved.</span>
           <span className="flex gap-5">
             <Link href="/privacy" className="hover:text-foreground">Privacy</Link>
+            <Link href="/sms" className="hover:text-foreground">SMS</Link>
             <Link href="/terms" className="hover:text-foreground">Terms</Link>
           </span>
         </div>

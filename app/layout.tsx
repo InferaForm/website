@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   ...pageMeta({
     title: 'Inferaform — Google & Meta Ads + AI Lead Follow-up',
-    description: 'We run your Google and Meta ads and follow up with every lead in under 60 seconds, so more leads turn into booked appointments.',
+    description: 'Pronto texts back the calls and enquiries you miss, in your business’s name, books them into your calendar and rings you to connect. We also run Google and Meta ads.',
     path: '/',
   }),
 }

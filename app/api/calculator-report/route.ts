@@ -72,7 +72,7 @@ ${rowsText}
 
 ${assumptionNote}
 
-Want to close the gap? Pronto, our follow-up system, texts every new lead within seconds and books the appointment. Get a free audit: ${SITE_URL}/#contact
+Want to close the gap? Pronto, our follow-up system, texts every new lead right away and books the appointment. Get a free audit: ${SITE_URL}/#contact
 
 Inferaform
 `
@@ -87,7 +87,7 @@ Inferaform
     <table style="width: 100%; border-collapse: collapse; border-top: 1px solid #ddd; border-bottom: 1px solid #ddd;">${rowsHtml}
     </table>
     <p style="font-size: 12px; color: #888;">${escapeHtml(assumptionNote)}</p>
-    <p>Want to close the gap? Pronto, our follow-up system, texts every new lead within seconds and books the appointment.</p>
+    <p>Want to close the gap? Pronto, our follow-up system, texts every new lead right away and books the appointment.</p>
     <p><a href="${SITE_URL}/#contact" style="display: inline-block; background: #c0f349; color: #111; padding: 10px 18px; border-radius: 8px; text-decoration: none; font-weight: bold;">Get a free audit</a></p>
     <p>Inferaform</p>
   </div>

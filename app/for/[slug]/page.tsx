@@ -52,7 +52,7 @@ function Bubble({ from, children, time }: { from: "customer" | "business"; child
 function Tiles({ className }: { className: string }) {
   return (
     <div className={`grid-cols-2 gap-4 text-sm ${className}`}>
-      <div className="rounded-xl border border-foreground/10 p-4"><Clock className="mb-2 h-4 w-4 text-primary" />Text and call within 60 seconds of every form, call or ad lead</div>
+      <div className="rounded-xl border border-foreground/10 p-4"><Clock className="mb-2 h-4 w-4 text-primary" />A text back for every missed call, form or ad lead, in your business&rsquo;s name</div>
       <div className="rounded-xl border border-foreground/10 p-4"><Moon className="mb-2 h-4 w-4 text-primary" />Nights, weekends and while you&rsquo;re on a job</div>
     </div>
   )
@@ -90,7 +90,7 @@ export default async function ProspectPage({ params }: Props) {
                   <p className="mt-3 text-sm text-muted-foreground">Your site tells customers: &ldquo;{p.replyPromise}&rdquo;. With this, they hear back in under a minute.</p>
                 ) : null}
                 <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                  <a href="#demo"><Button size="lg" className="w-full gap-2 sm:w-auto">Get the text on your phone <ArrowRight className="h-4 w-4" /></Button></a>
+                  <a href="#demo"><Button size="lg" className="w-full gap-2 sm:w-auto">See how it works <ArrowRight className="h-4 w-4" /></Button></a>
                   <a href={BOOKING_URL} target="_blank" rel="noreferrer"><Button size="lg" variant="outline" className="w-full sm:w-auto">Book 15 minutes</Button></a>
                 </div>
                 <Tiles className="mt-10 hidden lg:grid" />
@@ -141,7 +141,7 @@ export default async function ProspectPage({ params }: Props) {
         <Section className="py-16 text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">One {p.trade.toLowerCase()} business per area</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: $197/mo for the first three paid months instead of $297, month to month, after a free 7-day trial.
+            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: $197/mo for the first three paid months instead of $297, month to month, after a free 7-day trial. Pilots start January 2027, once US carriers approve texting in your business&rsquo;s name.
           </p>
           <a href={BOOKING_URL} target="_blank" rel="noreferrer" className="mt-8 inline-block"><Button size="lg" className="gap-2">Book 15 minutes with Huzaifa <ArrowRight className="h-4 w-4" /></Button></a>
           <p className="mt-4 text-sm text-muted-foreground">Or reply to <a href="mailto:hello@inferaform.com" className="text-primary hover:underline">hello@inferaform.com</a></p>

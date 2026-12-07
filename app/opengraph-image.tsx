@@ -25,7 +25,7 @@ export default function OgImage() {
           <div style={{ fontSize: 72, fontWeight: 700, lineHeight: 1.08 }}>Ads that bring you leads.</div>
           <div style={{ fontSize: 72, fontWeight: 700, lineHeight: 1.08, color: "#c0f349" }}>Automation that books them.</div>
         </div>
-        <div style={{ fontSize: 30, color: "#a1a1aa" }}>Google &amp; Meta ads · every lead answered in under 60 seconds</div>
+        <div style={{ fontSize: 30, color: "#a1a1aa" }}>Missed calls texted back · booked into your calendar</div>
       </div>
     ),
     size,

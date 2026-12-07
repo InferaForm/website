@@ -39,7 +39,7 @@ export function Navbar() {
         <div className="flex items-center gap-2">
           <a href={CLIENT_LOGIN_URL} className="hidden px-3 text-sm text-foreground/70 transition-colors hover:text-foreground lg:block">Client login</a>
           <Link href="/#demo">
-            <Button className="gap-2 whitespace-nowrap px-3.5 sm:px-5">Try the demo <ArrowRight className="hidden h-4 w-4 sm:block"/></Button>
+            <Button className="gap-2 whitespace-nowrap px-3.5 sm:px-5">Book a call <ArrowRight className="hidden h-4 w-4 sm:block"/></Button>
           </Link>
           <button
             type="button"

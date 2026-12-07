@@ -2,12 +2,12 @@
 
 import React, { useState } from "react"
 import { motion } from "framer-motion"
-import { ArrowRight, Check, MessageSquare, Smartphone } from "lucide-react"
+import { ArrowRight, CalendarCheck, Check, MessageSquare, Smartphone } from "lucide-react"
 import { Button } from "@/app/components/ui/button"
 import { Card, CardContent } from "@/app/components/ui/card"
 import { Input } from "@/app/components/ui/input"
 import { Label } from "@/app/components/ui/label"
-import { PRONTO_DEMO_URL, PUBLIC_BOOKING_URL } from "@/app/lib/site-data"
+import { DEMO_TEXT_LIVE, PRELAUNCH_NOTE, PRONTO_DEMO_URL, PUBLIC_BOOKING_URL } from "@/app/lib/site-data"
 import { Section, Pill, Reveal } from "./primitives"
 
 const consentText = (
@@ -26,6 +26,27 @@ function toE164(raw: string) {
   if (digits.length === 10) return `+1${digits}`
   if (digits.length === 11 && digits.startsWith("1")) return `+${digits}`
   return null
+}
+
+// Until our texting number is carrier-approved: no phone field, no promise of a text. Keeps the #demo anchor
+// that links already sent to prospects point at.
+function DemoPrelaunch({ industry }: { industry?: string }) {
+  return (
+    <Section id="demo" className="py-16 lg:py-24">
+      <div className="mx-auto max-w-2xl text-center">
+        <Pill>See it working</Pill>
+        <h2 className="mt-4 text-3xl font-bold sm:text-5xl">See it on a 10-minute call</h2>
+        <p className="mt-4 text-muted-foreground">
+          I&apos;ll show you what a missed {industry ? `${industry.toLowerCase()} ` : ""}caller would get from your business, step by step,
+          and answer any question about setting it up on your line.
+        </p>
+        <a href={PUBLIC_BOOKING_URL} target="_blank" rel="noreferrer" className="mt-8 inline-block">
+          <Button size="lg" className="gap-2"><CalendarCheck className="h-4 w-4"/> Book a 10-minute call <ArrowRight className="h-4 w-4"/></Button>
+        </a>
+        <p className="mx-auto mt-5 max-w-lg text-sm text-muted-foreground">{PRELAUNCH_NOTE}</p>
+      </div>
+    </Section>
+  )
 }
 
 export function DemoText({ industry }: { industry?: string }) {
@@ -70,6 +91,8 @@ export function DemoText({ industry }: { industry?: string }) {
       setSubmitting(false)
     }
   }
+
+  if (!DEMO_TEXT_LIVE) return <DemoPrelaunch industry={industry} />
 
   return (
     <Section id="demo" className="py-16 lg:py-24">

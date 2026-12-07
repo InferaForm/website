@@ -36,7 +36,7 @@ import { Navbar } from "@/app/components/site/Navbar"
 import { Footer } from "@/app/components/site/Footer"
 import { Contact } from "@/app/components/site/Contact"
 import { FaqList } from "@/app/components/site/FaqList"
-import { industries, CLIENT_LOGIN_URL } from "@/app/lib/site-data"
+import { industries, CLIENT_LOGIN_URL, PRELAUNCH_NOTE } from "@/app/lib/site-data"
 import { AdMakeover, LeadLeak, RampChart } from "@/app/components/site/Visuals"
 import { Testimonials } from "@/app/components/site/Blocks"
 import { JsonLd } from "@/app/components/site/JsonLd"
@@ -60,17 +60,18 @@ function Hero() {
         <motion.div variants={fadeUp} initial="hidden" animate="show">
           <Pill>Instant reply + booking for local service businesses</Pill>
           <h1 className="mt-6 text-4xl font-bold leading-[1.05] sm:text-6xl">
-            You miss their call at 2:40pm because you&apos;re on a job.{" "}
-            <span className="text-primary">At 2:41 they get a text back from your business.</span>
+            Miss a call while you&apos;re on a job?{" "}
+            <span className="text-primary">Pronto is built to text that caller back in your business&apos;s name and ring you to connect.</span>
           </h1>
           <p className="mt-6 max-w-xl text-lg text-muted-foreground">
-            Pronto texts your missed callers in your business&apos;s name, day or night, books them into your calendar, and rings your phone when they want to talk. No robot answers your phone. It also replies to web forms, Facebook leads and texts. Need more leads as well? We also run Google and Meta ads.
+            It answers missed callers by text, day or night, books them into your calendar, and rings your phone when they want to talk. No robot answers your phone. It also replies to web forms, Facebook leads and texts. Need more leads as well? We also run Google and Meta ads.
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
             <a href="#contact"><Button size="lg" className="w-full gap-2 sm:w-auto">Claim your free audit <ArrowRight className="h-4 w-4"/></Button></a>
-            <a href="#demo"><Button size="lg" variant="outline" className="w-full sm:w-auto">Text me the demo</Button></a>
+            <a href="#demo"><Button size="lg" variant="outline" className="w-full sm:w-auto">Book a 10-minute call</Button></a>
           </div>
+          <p className="mt-4 max-w-xl text-sm text-muted-foreground">{PRELAUNCH_NOTE}</p>
 
           <div className="mt-8 flex max-w-xl items-start gap-3 rounded-2xl border border-primary/25 bg-primary/[0.06] p-4">
             <Gift className="mt-0.5 h-5 w-5 flex-shrink-0 text-primary"/>
@@ -209,7 +210,7 @@ const services = [
   {
     icon: Workflow,
     title: "Lead Automation",
-    subtitle: "Every lead contacted in under 60 seconds",
+    subtitle: "Every lead answered right away, day or night",
     features: [
       "Instant text, call and email follow-up",
       "Text-back assistant that qualifies and books",
@@ -280,7 +281,7 @@ function Services() {
 const pipeline = [
   { icon: Megaphone, title: "Ad", desc: "Someone in your area sees your ad on Google or Facebook." },
   { icon: MousePointerClick, title: "Landing page", desc: "They land on a page built for one offer and fill in a short form." },
-  { icon: Zap, title: "Instant follow-up", desc: "Within 60 seconds they get a text and a call, day or night." },
+  { icon: Zap, title: "Instant follow-up", desc: "They get a text right away, and you get a call to connect, day or night." },
   { icon: CalendarCheck, title: "Booked", desc: "The AI answers questions, qualifies them and books the appointment." },
   { icon: TrendingUp, title: "Optimize", desc: "We see which ads produce booked jobs and put the budget there." },
 ]
@@ -338,10 +339,10 @@ function Pipeline() {
 
 // ---------- Pronto (our follow-up system) ----------
 // Price and pilot set by the pricing council, 7 Dec 2026 (council/runs/pricing/final.md).
-const assistantPriceLine = "Pronto on its own: $297/month, no setup fee, month to month. Try it free for 7 days first: no card, and it switches off by itself unless you keep it."
+const assistantPriceLine = "Pronto on its own: $297/month, no setup fee, month to month. Try it free for 7 days, counted from the day texting is live and tested on your line: no card, and it switches off by itself unless you keep it. Pilots start January 2027."
 
 const prontoFeatures = [
-  { icon: MessageSquare, title: "Texts every lead in seconds", desc: "Form, Facebook lead ad, missed call or text: the first reply goes out right away, day or night." },
+  { icon: MessageSquare, title: "Texts every lead right away", desc: "Form, Facebook lead ad, missed call or text: the first reply goes out right away, day or night." },
   { icon: PhoneCall, title: "Rings you to connect", desc: "Your phone rings with “New lead, press 1 to connect” so you can talk to them while they’re still interested." },
   { icon: CalendarCheck, title: "Answers and books", desc: "It answers questions about your business, offers real open times and books into your calendar." },
   { icon: BellRing, title: "Reminders and confirmations", desc: "Booked customers get reminders with a link to confirm or reschedule." },
@@ -478,9 +479,9 @@ const tiers = [
     name: "Reply assistant",
     price: "$297",
     period: "/mo",
-    for: "Pronto on its own, no ads needed. No setup fee, month to month. Free for 7 days first: no card, and it switches off by itself unless you keep it.",
+    for: "Pronto on its own, no ads needed. No setup fee, month to month. Free for 7 days, counted from the day texting is live and tested on your line: no card, and it switches off by itself unless you keep it.",
     features: [
-      "Text reply to every form, missed call and lead ad within a minute",
+      "Text reply to every form, missed call and lead ad, right away",
       "Rings you to connect while the lead is still interested",
       "Answers questions and books into your calendar",
       "Reminders, no-show and old-lead follow-up",

@@ -118,7 +118,7 @@ export function AdMakeover({ example, title = "What a better ad looks like" }: {
 const funnelStages = ["Leads", "Reached", "Booked", "Showed up"]
 const funnels = [
   { label: "Follow-up hours later", sub: "Typical callback the same or next day", values: [100, 45, 15, 10], fast: false },
-  { label: "Follow-up in under 60 seconds", sub: "Instant text and call, plus reminders", values: [100, 85, 40, 32], fast: true },
+  { label: "Instant follow-up", sub: "Instant text and call, plus reminders", values: [100, 85, 40, 32], fast: true },
 ]
 
 export function LeadLeak() {
