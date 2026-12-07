@@ -141,7 +141,7 @@ export default async function ProspectPage({ params }: Props) {
         <Section className="py-16 text-center">
           <h2 className="text-2xl font-bold sm:text-3xl">One {p.trade.toLowerCase()} business per area</h2>
           <p className="mx-auto mt-4 max-w-xl text-muted-foreground">
-            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: reduced pricing for the first three months, month to month.
+            I take on one {p.trade.toLowerCase()} company in {p.city} as a founding client: $197/mo for the first three paid months instead of $297, month to month, after a free 7-day trial.
           </p>
           <a href={BOOKING_URL} target="_blank" rel="noreferrer" className="mt-8 inline-block"><Button size="lg" className="gap-2">Book 15 minutes with Huzaifa <ArrowRight className="h-4 w-4" /></Button></a>
           <p className="mt-4 text-sm text-muted-foreground">Or reply to <a href="mailto:hello@inferaform.com" className="text-primary hover:underline">hello@inferaform.com</a></p>

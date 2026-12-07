@@ -337,8 +337,8 @@ function Pipeline() {
 }
 
 // ---------- Pronto (our follow-up system) ----------
-// TODO(founder): set price and pilot terms
-const assistantPriceLine = "Pronto on its own: from [PRICE]/month after a free [PILOT LENGTH] pilot."
+// Price and pilot set by the pricing council, 7 Dec 2026 (council/runs/pricing/final.md).
+const assistantPriceLine = "Pronto on its own: $297/month, no setup fee, month to month. Try it free for 7 days first: no card, and it switches off by itself unless you keep it."
 
 const prontoFeatures = [
   { icon: MessageSquare, title: "Texts every lead in seconds", desc: "Form, Facebook lead ad, missed call or text: the first reply goes out right away, day or night." },
@@ -476,10 +476,9 @@ function IndustriesTeaser() {
 const tiers = [
   {
     name: "Reply assistant",
-    // TODO(founder): set price and pilot terms
-    price: "[PRICE]",
+    price: "$297",
     period: "/mo",
-    for: "Pronto on its own, no ads needed. [PILOT TERMS]",
+    for: "Pronto on its own, no ads needed. No setup fee, month to month. Free for 7 days first: no card, and it switches off by itself unless you keep it.",
     features: [
       "Text reply to every form, missed call and lead ad within a minute",
       "Rings you to connect while the lead is still interested",
@@ -487,7 +486,7 @@ const tiers = [
       "Reminders, no-show and old-lead follow-up",
       "See every conversation and take over anytime",
     ],
-    cta: "Start with the assistant",
+    cta: "Start the free 7-day pilot",
   },
   {
     name: "Ads",
@@ -504,7 +503,7 @@ const tiers = [
   },
   {
     name: "Ads + Automation",
-    price: "$2,500",
+    price: "$1,797",
     period: "/mo",
     for: "The full system: leads in, appointments out",
     features: [
@@ -585,7 +584,7 @@ function Pricing() {
           <div>
             <p className="font-semibold">Founding client program</p>
             <p className="mt-1 text-sm text-muted-foreground">
-              We&apos;re building our first case studies. Founding clients get reduced pricing for 3 months and only one business per service area.
+              We&apos;re building our first case studies. Founding clients get the reply assistant for $197/mo for their first 3 paid months, one business per trade per town, in exchange for letting us share their results.
             </p>
           </div>
           <a href="#contact" className="flex-shrink-0"><Button variant="outline">Apply for a spot</Button></a>
